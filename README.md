@@ -13,8 +13,8 @@ An omnichannel, policy-grounded architecture for institutional intelligence, res
 
 | Name | Role |
 |---|---|
-| Mahmoud Alaa Omran | Team leader |
-| Amal Karmostaje | Team member |
+| Amal Karmostaje | Team leader |
+| Mahmoud Alaa Omran | Team member |
 | Mona Ismail | Team member |
 
 ## Purpose and business value
