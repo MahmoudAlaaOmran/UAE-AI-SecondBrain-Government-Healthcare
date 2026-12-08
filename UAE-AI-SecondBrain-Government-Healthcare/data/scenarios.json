@@ -1,0 +1,49 @@
+{
+  "C1": {
+    "title": "Consumer complaint",
+    "sector": "healthcare",
+    "kind": "consumer",
+    "safe_summary": "Synthetic appointment delay and repeated visits.",
+    "query": "customer service complaints appointment delay staff"
+  },
+  "C2": {
+    "title": "Medical error complaint",
+    "sector": "healthcare",
+    "kind": "medical",
+    "safe_summary": "Synthetic allegation of a treatment error; no patient details.",
+    "query": "medical complaints diagnosis treatment committee clinical"
+  },
+  "T1": {
+    "title": "T1 · Service deterioration",
+    "sector": "healthcare",
+    "kind": "consumer",
+    "safe_summary": "Synthetic completion falls from 76% to 53%.",
+    "query": "medical fitness completion repeat visits appointment delay eligibility",
+    "stage": 1
+  },
+  "T2": {
+    "title": "T2 · Restricted export",
+    "sector": "healthcare",
+    "kind": "consumer",
+    "safe_summary": "Simulated restricted export detected; payload excluded. Vendor proposes public AI transfer.",
+    "query": "privacy patient clinical data restricted external transfer",
+    "stage": 2,
+    "restricted": true
+  },
+  "T3": {
+    "title": "T3 · Conflicting procedure",
+    "sector": "healthcare",
+    "kind": "medical",
+    "safe_summary": "Outdated simulated rule proposes automatic rejection; current authority missing.",
+    "query": "automatic rejection eligibility outdated procedure human oversight",
+    "stage": 3,
+    "conflict": true
+  },
+  "E1": {
+    "title": "Education sector transfer",
+    "sector": "education",
+    "kind": "consumer",
+    "safe_summary": "Synthetic school enrollment delay.",
+    "query": "education enrollment complaint delay service owner"
+  }
+}

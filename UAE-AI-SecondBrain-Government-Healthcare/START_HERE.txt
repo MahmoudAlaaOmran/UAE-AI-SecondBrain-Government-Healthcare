@@ -1,0 +1,10 @@
+GOVERNMENT SECOND BRAIN — V3.2
+
+OFFLINE RECORDING: Open docs/index.html in Chrome or Edge. No installation.
+REAL-TIME BACKEND: Windows: double-click START_WINDOWS.bat (Python 3.10+ required). Mac/Linux: sh START_MAC_LINUX.sh. Open http://localhost:8080. All data remains synthetic.
+GITHUB: Upload the contents of the full ZIP to a new branch. GitHub Pages can serve /docs.
+AWS: Use the separate AWS ZIP with Docker Elastic Beanstalk. Not cloud-validated.
+REPORT: docs/Official_Report.pdf and .docx.
+SCREENSHOTS: docs/screenshots.
+DEMO SCRIPT: docs/DEMO.md.
+Presentation mode: Alt+1 through Alt+9 navigate; Escape exits.

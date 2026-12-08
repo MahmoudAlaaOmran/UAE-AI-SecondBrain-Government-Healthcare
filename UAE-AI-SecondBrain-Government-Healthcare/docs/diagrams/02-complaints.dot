@@ -1,0 +1,10 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad="0.18",nodesep="0.24",ranksep="0.32"]; node [shape=box,style="rounded,filled",fillcolor="#e8f3f5",color="#247080",fontname="DejaVu Sans",fontsize=11,margin="0.14,0.09"]; edge [color="#587781",arrowsize=0.7];
+"Intake" -> "Classification";
+"Classification" -> "Consumer service issue";
+"Classification" -> "Alleged medical error";
+"Consumer service issue" -> "Service owner review";
+"Alleged medical error" -> "Clinical governance review";
+"Service owner review" -> "Human disposition";
+"Clinical governance review" -> "Human disposition";
+"Human disposition" -> "Approved learning (future)";
+}
