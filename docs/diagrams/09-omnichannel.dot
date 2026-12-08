@@ -1,7 +1,0 @@
-digraph G { graph [rankdir=TB,bgcolor="white",pad=.2,nodesep=.18,ranksep=.3,label="Omnichannel institutional intelligence | proposed integrations",labelloc=t,fontsize=17,fontname="DejaVu Sans"]; node [shape=box,style="rounded,filled",color="#326578",fillcolor="#eaf4f5",fontname="DejaVu Sans",fontsize=10,margin=".15,.10"]; edge [color="#536c7c",arrowsize=.65];
-a [label="Customer voice\nCustomer Pulse • digital feedback forms\nContact center • calls • mystery shopper\nGoogle Reviews"]; b [label="Case management\nNational CRM • Entity CRM"]; c [label="Digital service signals\nService transactions • website • mobile app\nKPI performance"]; d [label="Institutional context\nInitiatives • internal policies • external policies\nHR system • Wareed (approved aggregates)"]; {rank=same;a;b;c;d}
-x [label="Approved read-only adapters\nSource registry • purpose • classification • provenance"]; a->x;b->x;c->x;d->x;
-y [label="Normalize and correlate\nExplicit linked references • retain lineage • minimize data"]; x->y;
-z [label="Institutional memory\nPublic policy index + approved aggregate signals + initiative links"]; y->z;
-w [label="Independent role assessments and mediation\nArticle 5: authority/oversight • Article 6: rights • Article 7: protection",fillcolor="#fff1d8",color="#a46a22"]; z->w;
-h [label="Authorized service / clinical / policy owners\nHuman review • improvement actions • approved learning"]; w->h; p [label="PMO-level approved aggregates only\nNo raw customer or clinical records",fillcolor="#e5edf8"]; h->p;}

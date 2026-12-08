@@ -1,8 +1,0 @@
-digraph G { graph [rankdir=TB,bgcolor="white",pad="0.18",nodesep="0.24",ranksep="0.32"]; node [shape=box,style="rounded,filled",fillcolor="#e8f3f5",color="#247080",fontname="DejaVu Sans",fontsize=11,margin="0.14,0.09"]; edge [color="#587781",arrowsize=0.7];
-"EHS sector brain" -> "Aggregate-only gateway";
-"Education sector brain" -> "Aggregate-only gateway";
-"Transport sector brain" -> "Aggregate-only gateway";
-"Aggregate-only gateway" -> "PMO intelligence layer";
-"PMO intelligence layer" -> "Cross-sector trends / coordination";
-"Cross-sector trends / coordination" -> "Authorized entity review";
-}

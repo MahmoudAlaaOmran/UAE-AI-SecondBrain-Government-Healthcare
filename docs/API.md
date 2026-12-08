@@ -1,8 +1,0 @@
-# API V3
-All calls are synthetic/public only; no login, case creation from arbitrary text, or external writes. Limit exposure via an authenticated reverse proxy. JSON responses and errors. GET /health, /api/cases, /api/evaluate?id=C1|C2|E1, /api/search?q=...&sector=healthcare|education&country=UAE, /api/federation, /api/run?id=<run UUID>. POST /api/run with {} returns id/stage/events. POST /api/advance with {"id":"...","stage":1} releases next event (1–3), 400 for stale or skipped stage. Run UUID is an unguessable identifier, not authorization. Events include timestamps, preceding SHA-256, case decisions, role status/mandate/citations, model mode and denied actions. Database uses conditional update and transaction for sequential event writes. External model execution happens before commit; concurrent duplicate requests may spend inference cost. Add authentication, rate limits, TLS and independently anchored audit for deployment beyond restricted judging. No personal information in query strings; query text is not application logged. Proxy logs may retain URLs.
-
-## V3.1 read-only endpoints
-`GET /api/channels`: 13 source descriptors; no live data. `GET /api/channel-intelligence`: fixed synthetic correlation counts, provenance channels and recommended review. `GET /api/governance`: article 1–11 design mapping, unverified publication status. Mapping is not sent to external models.
-
-## V3.2 replay API
-GET /api/feed?step=0..14 returns the fixed synthetic prefix, sequence, theme, explicit reference, duplicate flag, step, total and distinct count. The server computes the result on request; no source is connected. GET / serves the interactive simulator; /classic retains the earlier interface.

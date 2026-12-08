@@ -1,1 +1,0 @@
-"""Synthetic government intelligence sandbox."""
