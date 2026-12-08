@@ -1,0 +1,8 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad="0.18",nodesep="0.24",ranksep="0.32"]; node [shape=box,style="rounded,filled",fillcolor="#e8f3f5",color="#247080",fontname="DejaVu Sans",fontsize=11,margin="0.14,0.09"]; edge [color="#587781",arrowsize=0.7];
+"Curated bilingual summaries" -> "Sector and access filter";
+"Sector and access filter" -> "Unicode tokenization";
+"Unicode tokenization" -> "TF-IDF sparse vectors";
+"TF-IDF sparse vectors" -> "Cosine ranking";
+"Cosine ranking" -> "Top four sources";
+"Top four sources" -> "Source ID / status / URL";
+}

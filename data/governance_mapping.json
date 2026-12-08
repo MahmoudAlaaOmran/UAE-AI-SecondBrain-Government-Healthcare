@@ -1,0 +1,86 @@
+{
+  "title": "Federal Decree-Law No. (7) of 2026 concerning the Use of Artificial Intelligence Systems in Federal Entities (working English translation)",
+  "issued": "2026-10-01",
+  "gazette_date": null,
+  "effective_date": null,
+  "source_status": "User-supplied Arabic copy; Gazette publication and public redistribution permission not independently verified. Mapping is a design interpretation, not a legal determination. Original PDF excluded from release; not indexed or sent to external models. Review permission before public upload.",
+  "articles": [
+    {
+      "article": 1,
+      "subject": "Definitions",
+      "requirement": "Define system capabilities, assistant AI autonomy, tools, roles and accountable federal entities.",
+      "alignment": "Inventory and capability declaration; classify by actual behavior.",
+      "implementation": "Documented; inventory workflow proposed"
+    },
+    {
+      "article": 2,
+      "subject": "Objectives",
+      "requirement": "Efficiency, service quality, lawfulness, accountability, oversight, mandate protection, information protection and fairness.",
+      "alignment": "Measure routing quality and service outcomes; prohibit unsafe decisions; fairness benchmark.",
+      "implementation": "Synthetic safety tests; fairness and outcomes pending"
+    },
+    {
+      "article": 3,
+      "subject": "Scope",
+      "requirement": "Federal work, committees and delegated activities; exception for non-autonomous analysis/content/suggestion tools and specified private-sector/free-zone uses.",
+      "alignment": "Assess each deployment and delegated/vendor activity; advisory-only sandbox may fall outside scope; legal review required.",
+      "implementation": "Scope decision support documented; no legal determination"
+    },
+    {
+      "article": 4,
+      "subject": "Controls",
+      "requirement": "Cabinet may issue general, special and professional-use controls.",
+      "alignment": "Versioned control registry and sector configuration; hold release until applicable requirements verified.",
+      "implementation": "Design only; implementing decisions not verified"
+    },
+    {
+      "article": 5,
+      "subject": "Limits of use",
+      "requirement": "Preserve statutory authority and discretionary powers; assess risk before/during use; disclose material AI involvement in legally effective individual actions; proportionate human oversight.",
+      "alignment": "No clinical liability/eligibility decisions; require human review; proposed risk register, disclosure workflow and approval record.",
+      "implementation": "Baseline gates tested; authenticated approvals, risk lifecycle and disclosure pending"
+    },
+    {
+      "article": 6,
+      "subject": "Legal safeguards",
+      "requirement": "Do not impair legal guarantees, procedures, deadlines, rights, powers, grievance, objection, appeal or review.",
+      "alignment": "Preserve human complaint/appeal route, original deadlines and case continuity; never auto-close or auto-reject.",
+      "implementation": "No autonomous closure/rejection; deadline and appeal integration proposed"
+    },
+    {
+      "article": 7,
+      "subject": "Data protection",
+      "requirement": "Limit access to authorized necessary purpose; respect classification and processing restrictions; prevent unauthorized access, use, disclosure or modification.",
+      "alignment": "T2 block and no external inference on restricted event; production purpose/role filters, minimization, access controls and secure connectors.",
+      "implementation": "Synthetic T2 tested; real classification/access enforcement pending"
+    },
+    {
+      "article": 8,
+      "subject": "Regularization",
+      "requirement": "Existing in-scope federal systems at commencement must regularize within one year of commencement, subject to Cabinet extension.",
+      "alignment": "Inventory, gap register and remediation plan; deadline only after verified effective date.",
+      "implementation": "Proposed; effective date unverified"
+    },
+    {
+      "article": 9,
+      "subject": "Implementing decisions",
+      "requirement": "Cabinet issues decisions necessary for implementation.",
+      "alignment": "Register implementing decisions, owner and effective date; review before deployment.",
+      "implementation": "Proposed; not verified"
+    },
+    {
+      "article": 10,
+      "subject": "Repeals",
+      "requirement": "Conflicting provisions repealed to extent of conflict.",
+      "alignment": "Flag policy conflicts; refer to competent legal owner; no automatic legal precedence determination.",
+      "implementation": "T3 synthetic hold tested; legal conflict resolution pending"
+    },
+    {
+      "article": 11,
+      "subject": "Publication and commencement",
+      "requirement": "Publication in Official Gazette; effective following day.",
+      "alignment": "Require verified Gazette date and approved version; no inferred effective date.",
+      "implementation": "Source supplied; publication not independently verified"
+    }
+  ]
+}

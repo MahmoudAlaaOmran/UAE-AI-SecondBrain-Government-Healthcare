@@ -1,7 +1,9 @@
 # Government Second Brain in Healthcare | V3.2 competition candidate
-AI for Good Lab UAE 2026 • EHS reference use case 
+AI for Good Lab UAE 2026 • EHS reference use case • synthetic sandbox, not a government deployment.
 
- [Official five-page report](docs/Official_Report.pdf).
+**Existing project repository:** [https://github.com/MahmoudAlaaOmran/UAE-AI-SecondBrain-Government-Healthcare](https://github.com/MahmoudAlaaOmran/UAE-AI-SecondBrain-Government-Healthcare). This ZIP is an unpublished replacement release for that repository.
+
+**Acceptance:** [27 November feedback and mentoring criteria](docs/ACCEPTANCE.md). [Official five-page report](docs/Official_Report.pdf).
 
 V3 extends V2 with sequential, persisted T1→T2→T3 events, role-specific evidence, cumulative vetoes, a simulated PMO aggregate view, public-source provenance and an optional Bedrock advisory adapter and BGE-M3 hybrid retrieval profile. The default runs offline with TF-IDF and deterministic role evaluators; the AI profile requires installation and verification. No clinical or legal decisions or external actions are executed.
 
